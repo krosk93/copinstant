@@ -234,6 +234,35 @@ export default async function HomePage({
         </div>
       </section>
 
+      <section className="border-y border-line bg-paper-2/50">
+        <div className="container-page py-10 md:py-12">
+          <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div className="flex items-start gap-4">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand text-white">
+                <Icon name="store" size={23} />
+              </span>
+              <div>
+                <p className="eyebrow">{dict.family.eyebrow}</p>
+                <h2 className="mt-3 font-display text-2xl font-bold tracking-[-0.03em] sm:text-3xl">
+                  {dict.family.title}
+                </h2>
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+                  {dict.family.description}
+                </p>
+              </div>
+            </div>
+            <ul className="flex flex-wrap gap-2 md:max-w-xs md:justify-end">
+              {dict.family.points.map((point) => (
+                <li key={point} className="chip">
+                  <Icon name="check" size={14} className="text-brand" />
+                  {point}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section className="section">
         <div className="container-page">
           <Reveal>

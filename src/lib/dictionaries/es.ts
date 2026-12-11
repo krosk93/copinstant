@@ -4,14 +4,14 @@ export const es = {
   htmlLang: "es",
   meta: {
     home: {
-      title: "Copinstant · Impresión y encuadernación en León",
+      title: "Copinstant · Copistería familiar en León",
       description:
-        "Copistería en León: impresiones y fotocopias en un pispás, encuadernación, plastificado, tesis doctorales y papelería. Pide online y recoge en 1 hora.",
+        "Copistería familiar en León: impresiones y fotocopias en un pispás, encuadernación, plastificado, tesis doctorales y papelería. Pide online y recoge en 1 hora.",
     },
     print: {
       title: "Impresión y fotocopias en León · Copinstant",
       description:
-        "Fotocopias e impresiones en blanco y negro o color, A4 y A3, con precios por copia y bonos. Pide online y recoge en León en 1 hora.",
+        "Fotocopias e impresiones en blanco y negro o color, A4 y A3, con precios por copia y tarifas que bajan al por mayor. Pide online y recoge en León en 1 hora.",
     },
     binding: {
       title: "Encuadernación en León: espiral, térmica, PUR y cosida · Copinstant",
@@ -75,9 +75,20 @@ export const es = {
     skipToContent: "Ir al contenido",
     shopNote: "Pedidos online en imprime.copinstant.com",
   },
+  family: {
+    eyebrow: "Negocio familiar",
+    title: "De barrio, de confianza.",
+    description:
+      "Copinstant es una copistería familiar en La Palomera. Trato cercano, precios claros y el trabajo bien hecho. Si tienes una duda o un encargo especial, te ayudamos en el mostrador.",
+    points: ["Atención personal", "Precios claros", "En La Palomera"],
+    bannerTitle: "Negocio familiar, atención de verdad.",
+    bannerText:
+      "Somos de aquí y nos gusta tratar a cada cliente como se merece. Cuéntanos qué necesitas.",
+    bannerCta: "Hablar con nosotros",
+  },
   home: {
     hero: {
-      eyebrow: "Copistería en León · La Palomera",
+      eyebrow: "Copistería familiar en León · La Palomera",
       title: "Impresión, encuadernación y papelería en León.",
       accent: "En un pispás.",
       description:
@@ -85,7 +96,7 @@ export const es = {
       primary: "Subir archivos",
       secondary: "Ver precios",
       callHint: "¿Prefieres hablar?",
-      badges: ["Recogida en 1 hora", "Envío a domicilio", "Online 24/7"],
+      badges: ["Negocio familiar", "Recogida en 1 hora", "Envío a domicilio", "Online 24/7"],
       stats: [
         { value: "1 h", label: "para recoger tu pedido" },
         { value: "0,035 €", label: "por copia B/N online" },
@@ -159,7 +170,7 @@ export const es = {
       emailCta: "Enviar por email",
       webHint: "El precio online se aplica a pedidos de la tienda web.",
       promo:
-        "¿Imprimes mucho? Pregunta por nuestro bono de 800 caras B/N por 9,99 €.",
+        "¿Tienes un encargo especial? Somos un negocio familiar y te ayudamos a resolverlo.",
       quantityChips: ["10", "50", "100", "500"],
     },
     steps: {
@@ -197,7 +208,7 @@ export const es = {
           title: "Blanco y negro",
           price: "0,035 €",
           unit: "por copia A4 online",
-          details: ["En tienda desde 0,04 €", "Bono de 800 caras B/N por 9,99 €"],
+          details: ["En tienda desde 0,04 €", "Precio único online"],
           href: "/impresion",
           featured: false,
         },
@@ -296,13 +307,6 @@ export const es = {
       description:
         "Fotocopias, apuntes, planos y documentos en blanco y negro o color. A4 y A3, con tarifas que bajan al por mayor.",
       badges: ["A4 y A3", "B/N y color", "Recogida en 1 h", "Envío a domicilio"],
-    },
-    bond: {
-      tag: "Bono de bienvenida",
-      title: "800 caras B/N por 9,99 €",
-      description:
-        "Tu primer bono de 800 caras en blanco y negro por menos de 10 €. Perfecto para el semestre.",
-      cta: "Pedir mi bono",
     },
     pricing: {
       eyebrow: "Tarifas",
@@ -548,7 +552,7 @@ export const es = {
       eyebrow: "Contacto",
       title: "Hablemos.",
       description:
-        "¿Tienes un encargo especial, una tesis o una duda con tu pedido? Escríbenos, llámanos o pásate por la tienda. Estamos en La Palomera.",
+        "Somos un negocio familiar en La Palomera. ¿Tienes un encargo especial, una tesis o una duda con tu pedido? Escríbenos, llámanos o pásate por la tienda.",
     },
     cards: {
       phone: "Teléfono",
@@ -581,7 +585,7 @@ export const es = {
   },
   footer: {
     tagline:
-      "Fotocopias, impresiones, encuadernación y papelería en León. Rápido, cercano y sin complicaciones.",
+      "Copistería familiar en León. Fotocopias, impresiones, encuadernación y papelería. Rápido, cercano y sin complicaciones.",
     servicesTitle: "Servicios",
     contactTitle: "Contacto",
     hoursTitle: "Horario",

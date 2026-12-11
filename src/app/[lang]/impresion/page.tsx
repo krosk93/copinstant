@@ -1,5 +1,6 @@
+import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
-import { Icon, PlaneMark } from "@/components/icons";
+import { Icon } from "@/components/icons";
 import { PageHero } from "@/components/page-hero";
 import { PrintPricingTables } from "@/components/print-pricing-tables";
 import { Reveal } from "@/components/reveal";
@@ -55,37 +56,27 @@ export default async function PrintPage({
 
       <section className="container-page pt-10">
         <Reveal>
-          <div className="relative overflow-hidden rounded-[2rem] bg-ink p-6 text-paper sm:p-8">
-            <div
-              aria-hidden="true"
-              className="halftone absolute inset-0 opacity-[0.08]"
-            />
-            <PlaneMark
-              aria-hidden="true"
-              className="absolute -right-8 -top-10 h-40 w-40 rotate-6 text-white/[0.07]"
-            />
-            <div className="relative flex flex-col justify-between gap-6 md:flex-row md:items-center">
+          <div className="flex flex-col gap-5 rounded-[2rem] border border-line bg-brand-soft/60 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+            <div className="flex items-start gap-4">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand text-white">
+                <Icon name="store" size={23} />
+              </span>
               <div>
-                <span className="inline-flex rounded-full bg-brand px-3 py-1 text-[0.65rem] font-bold uppercase tracking-[0.1em] text-white">
-                  {t.bond.tag}
-                </span>
-                <h2 className="mt-4 font-display text-2xl font-bold tracking-[-0.03em] sm:text-3xl">
-                  {t.bond.title}
+                <h2 className="font-display text-2xl font-bold tracking-[-0.03em]">
+                  {dict.family.bannerTitle}
                 </h2>
-                <p className="mt-2 max-w-xl text-sm leading-relaxed text-paper/60 sm:text-base">
-                  {t.bond.description}
+                <p className="mt-1 max-w-xl text-sm leading-relaxed text-muted">
+                  {dict.family.bannerText}
                 </p>
               </div>
-              <a
-                href={site.shopUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary shrink-0"
-              >
-                {t.bond.cta}
-                <Icon name="arrow-up-right" size={16} />
-              </a>
             </div>
+            <Link
+              href={localePath(lang, "/contacto")}
+              className="btn btn-dark shrink-0"
+            >
+              {dict.family.bannerCta}
+              <Icon name="arrow-right" size={16} />
+            </Link>
           </div>
         </Reveal>
       </section>

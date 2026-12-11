@@ -21,7 +21,7 @@ La raíz `/` redirige a `/es` o `/en` según el `Accept-Language` del navegador 
 | Ruta | Contenido |
 | --- | --- |
 | `/[lang]` | Inicio: hero, servicios, calculadora de precios, cómo funciona, tarifas, tesis, papelería, FAQ y contacto |
-| `/[lang]/impresion` | Tarifas de impresión, bono de bienvenida, acabados y formatos |
+| `/[lang]/impresion` | Tarifas de impresión, acabados y formatos |
 | `/[lang]/encuadernacion` | Tipos de encuadernación y tablas de precios de espiral y térmica |
 | `/[lang]/papeleria` | Categorías, formas de compra y catálogo online |
 | `/[lang]/tesis` | Formatos, tapas, encuadernación y proceso para tesis doctorales |

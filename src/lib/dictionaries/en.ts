@@ -6,14 +6,14 @@ export const en: Dictionary = {
   htmlLang: "en",
   meta: {
     home: {
-      title: "Copinstant · Printing and binding in León",
+      title: "Copinstant · Family-run copy shop in León",
       description:
-        "Copy shop in León: printing and photocopies in a flash, binding, lamination, doctoral theses and stationery. Order online and collect within the hour.",
+        "Family-run copy shop in León: printing and photocopies in a flash, binding, lamination, doctoral theses and stationery. Order online and collect within the hour.",
     },
     print: {
       title: "Printing and photocopies in León · Copinstant",
       description:
-        "Black & white or colour printing and photocopies, A4 and A3, with per-copy prices and bundles. Order online and collect in León within the hour.",
+        "Black & white or colour printing and photocopies, A4 and A3, with per-copy prices and rates that drop as you print more. Order online and collect in León within the hour.",
     },
     binding: {
       title: "Binding in León: spiral, thermal, PUR and sewn · Copinstant",
@@ -77,9 +77,20 @@ export const en: Dictionary = {
     skipToContent: "Skip to content",
     shopNote: "Online orders at imprime.copinstant.com",
   },
+  family: {
+    eyebrow: "Family-run business",
+    title: "Local roots, trusted service.",
+    description:
+      "Copinstant is a family-run copy shop in La Palomera. Friendly service, clear prices and a job done properly. If you have a question or a special job, we'll help you at the counter.",
+    points: ["Personal service", "Clear prices", "In La Palomera"],
+    bannerTitle: "A family business, real service.",
+    bannerText:
+      "We're local and we treat every customer the way they deserve. Tell us what you need.",
+    bannerCta: "Talk to us",
+  },
   home: {
     hero: {
-      eyebrow: "Copy shop in León · La Palomera",
+      eyebrow: "Family-run copy shop in León · La Palomera",
       title: "Printing, binding and stationery in León.",
       accent: "In a flash.",
       description:
@@ -87,7 +98,7 @@ export const en: Dictionary = {
       primary: "Upload files",
       secondary: "See prices",
       callHint: "Rather talk to us?",
-      badges: ["Ready in 1 hour", "Home delivery", "Online 24/7"],
+      badges: ["Family-run", "Ready in 1 hour", "Home delivery", "Online 24/7"],
       stats: [
         { value: "1 h", label: "to pick up your order" },
         { value: "€0.035", label: "per B&W copy online" },
@@ -161,7 +172,7 @@ export const en: Dictionary = {
       emailCta: "Send by email",
       webHint: "The online price applies to orders placed in the web shop.",
       promo:
-        "Printing a lot? Ask about our 800-face B&W bundle for €9.99.",
+        "Got a special job? We're a family-run shop and we'll help you sort it.",
       quantityChips: ["10", "50", "100", "500"],
     },
     steps: {
@@ -199,7 +210,7 @@ export const en: Dictionary = {
           title: "Black & white",
           price: "€0.035",
           unit: "per A4 copy online",
-          details: ["In store from €0.04", "800-face B&W bundle for €9.99"],
+          details: ["In store from €0.04", "Single online price"],
           href: "/impresion",
           featured: false,
         },
@@ -298,13 +309,6 @@ export const en: Dictionary = {
       description:
         "Photocopies, notes, plans and documents in black & white or colour. A4 and A3, with rates that drop as you print more.",
       badges: ["A4 and A3", "B&W and colour", "Ready in 1 h", "Home delivery"],
-    },
-    bond: {
-      tag: "Welcome bundle",
-      title: "800 B&W faces for €9.99",
-      description:
-        "Your first 800 black & white faces for under €10. Perfect for the semester.",
-      cta: "Get my bundle",
     },
     pricing: {
       eyebrow: "Rates",
@@ -550,7 +554,7 @@ export const en: Dictionary = {
       eyebrow: "Contact",
       title: "Let's talk.",
       description:
-        "A special job, a thesis or a question about your order? Email us, call us or drop by the store. We're in La Palomera.",
+        "We're a family-run business in La Palomera. A special job, a thesis or a question about your order? Email us, call us or drop by the store.",
     },
     cards: {
       phone: "Phone",
@@ -583,7 +587,7 @@ export const en: Dictionary = {
   },
   footer: {
     tagline:
-      "Photocopies, printing, binding and stationery in León. Fast, friendly and hassle-free.",
+      "Family-run copy shop in León. Photocopies, printing, binding and stationery. Fast, friendly and hassle-free.",
     servicesTitle: "Services",
     contactTitle: "Contact",
     hoursTitle: "Opening hours",
