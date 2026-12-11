@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PlaneMark } from "./icons";
+import { CopinstantPlane } from "./copinstant-plane";
 
 type CtaAction = {
   label: string;
@@ -58,10 +58,7 @@ export function CtaBand({
   return (
     <section className="relative overflow-hidden bg-brand text-white">
       <div aria-hidden="true" className="halftone absolute inset-0 opacity-20" />
-      <PlaneMark
-        aria-hidden="true"
-        className="absolute -right-10 -top-16 h-64 w-64 rotate-6 text-white/10 sm:-right-4 sm:h-80 sm:w-80"
-      />
+      <CopinstantPlane className="absolute -right-10 -top-16 h-64 w-64 rotate-6 text-white/10 sm:-right-4 sm:h-80 sm:w-80" />
       <div className="container-page relative py-16 text-center md:py-20">
         {eyebrow ? (
           <p className="text-[0.7rem] font-bold uppercase tracking-[0.18em] text-white/70">

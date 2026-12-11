@@ -64,7 +64,7 @@ export function Header({
 
       <div className="sticky top-0 z-50 border-b border-line/80 bg-paper/90 backdrop-blur-xl">
         <div className="container-page flex h-[4.5rem] items-center justify-between gap-4">
-          <Logo lang={lang} ariaLabel={nav.home} />
+          <Logo lang={lang} ariaLabel={nav.home} priority />
 
           <nav className="hidden items-center gap-1 lg:flex" aria-label={nav.main}>
             {links.map((link) => {
@@ -160,7 +160,7 @@ export function Header({
           className="fixed inset-0 z-[60] flex flex-col bg-paper lg:hidden"
         >
           <div className="flex h-[4.5rem] shrink-0 items-center justify-between border-b border-line px-5">
-            <Logo lang={lang} ariaLabel={nav.home} />
+            <Logo lang={lang} ariaLabel={nav.home} priority />
             <button
               type="button"
               onClick={() => setOpen(false)}

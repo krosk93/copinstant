@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { Faq } from "@/components/faq";
-import { Icon, PlaneMark, type IconName } from "@/components/icons";
+import { CopinstantPlane } from "@/components/copinstant-plane";
+import { Icon, type IconName } from "@/components/icons";
 import { PriceCalculator } from "@/components/price-calculator";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
@@ -212,8 +213,8 @@ export default async function HomePage({
                   </p>
                 </div>
 
-                <div className="absolute -right-3 bottom-28 flex h-16 w-16 rotate-6 items-center justify-center rounded-full bg-brand text-white shadow-xl sm:-right-6">
-                  <PlaneMark className="h-9 w-9" />
+                <div className="absolute -right-3 bottom-28 flex h-16 w-16 rotate-6 items-center justify-center rounded-full border border-line bg-[#fffdf9] text-brand shadow-xl sm:-right-6">
+                  <CopinstantPlane className="h-10 w-10" />
                 </div>
               </div>
             </div>
@@ -520,10 +521,7 @@ export default async function HomePage({
 
       <section className="relative overflow-hidden bg-brand text-white">
         <div aria-hidden="true" className="halftone absolute inset-0 opacity-[0.16]" />
-        <PlaneMark
-          aria-hidden="true"
-          className="absolute -right-12 -top-14 h-64 w-64 rotate-6 text-white/10 sm:h-80 sm:w-80"
-        />
+        <CopinstantPlane className="absolute -right-12 -top-14 h-64 w-64 rotate-6 text-white/10 sm:h-80 sm:w-80" />
         <div className="container-page relative grid gap-8 py-14 md:py-20 lg:grid-cols-[1fr_1fr] lg:items-end">
           <div>
             <p className="text-[0.7rem] font-bold uppercase tracking-[0.18em] text-white/70">

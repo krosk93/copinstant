@@ -211,32 +211,3 @@ export function Icon({ name, size = 24, ...props }: IconProps) {
   );
 }
 
-export function PlaneMark({ className = "" }: { className?: string }) {
-  return (
-    <svg
-      viewBox="0 0 40 40"
-      fill="none"
-      aria-hidden="true"
-      focusable="false"
-      className={className}
-    >
-      <path
-        d="M3.5 18.8 36 4 27.8 36 18.2 25.2 10.5 31v-8.4L3.5 18.8Z"
-        fill="currentColor"
-      />
-      <path
-        d="M10.5 22.6 36 4"
-        stroke="var(--color-paper)"
-        strokeWidth="2.4"
-        strokeLinecap="round"
-      />
-      <path
-        d="M18.2 25.2 22.4 20"
-        stroke="var(--color-paper)"
-        strokeWidth="2"
-        strokeLinecap="round"
-        opacity="0.75"
-      />
-    </svg>
-  );
-}
