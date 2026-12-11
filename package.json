@@ -1,12 +1,13 @@
 {
-  "name": "scaffold-tmp",
+  "name": "copinstant",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "pages:postbuild": "node scripts/pages-postbuild.mjs"
   },
   "dependencies": {
     "next": "16.5.1",
@@ -22,5 +23,6 @@
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
-  }
+  },
+  "description": "Web de Copinstant, copistería e imprenta en León"
 }
