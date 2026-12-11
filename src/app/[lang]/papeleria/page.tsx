@@ -56,7 +56,7 @@ export default async function StationeryPage({
                   <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-soft text-brand">
                     <Icon name={categoryIcons[index]} size={21} />
                   </span>
-                  <h3 className="mt-5 font-display text-lg font-bold">
+                  <h3 className="mt-5 font-display text-lg font-semibold">
                     {item.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">
@@ -86,7 +86,7 @@ export default async function StationeryPage({
                     <span className="flex h-10 w-10 items-center justify-center rounded-full bg-paper-2 text-ink">
                       <Icon name={shippingIcons[index]} size={19} />
                     </span>
-                    <h3 className="mt-4 font-display text-base font-bold">
+                    <h3 className="mt-4 font-display text-base font-semibold">
                       {item.title}
                     </h3>
                     <p className="mt-2 text-xs leading-relaxed text-muted">

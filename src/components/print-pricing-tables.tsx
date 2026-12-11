@@ -24,7 +24,7 @@ export function PrintPricingTables({
           >
             <div className="flex items-baseline justify-between gap-4 border-b border-line bg-paper-2/50 px-5 py-4">
               <div>
-                <h3 className="font-display text-lg font-bold tracking-[-0.02em] sm:text-xl">
+                <h3 className="font-display text-lg font-semibold tracking-[-0.01em] sm:text-xl">
                   {table.title[lang as "es" | "en"]}
                 </h3>
                 <p className="mt-0.5 text-xs text-muted sm:text-sm">

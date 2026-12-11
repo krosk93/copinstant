@@ -60,7 +60,7 @@ export default async function BindingPage({
                       </span>
                     ) : null}
                   </div>
-                  <h3 className="mt-6 font-display text-2xl font-bold tracking-[-0.03em]">
+                  <h3 className="mt-6 font-display text-2xl font-semibold tracking-[-0.015em]">
                     {item.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">
@@ -71,7 +71,7 @@ export default async function BindingPage({
                       <Icon name="check" size={15} className="text-brand" />
                       {item.bestFor}
                     </span>
-                    <span className="ml-auto font-display font-bold text-ink">
+                    <span className="ml-auto font-display font-semibold text-ink">
                       {item.price}
                     </span>
                   </div>

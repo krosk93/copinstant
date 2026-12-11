@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Inter } from "next/font/google";
+import { Coming_Soon, Fredoka, Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
@@ -19,8 +19,15 @@ const inter = Inter({
   display: "swap",
 });
 
-const bricolage = Bricolage_Grotesque({
-  variable: "--font-bricolage",
+const fredoka = Fredoka({
+  variable: "--font-fredoka",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const comingSoon = Coming_Soon({
+  variable: "--font-coming-soon",
+  weight: "400",
   subsets: ["latin"],
   display: "swap",
 });
@@ -64,7 +71,10 @@ export default async function LocaleLayout({
   const dict = getDictionary(lang);
 
   return (
-    <html lang={lang} className={`${inter.variable} ${bricolage.variable}`}>
+    <html
+      lang={lang}
+      className={`${inter.variable} ${fredoka.variable} ${comingSoon.variable}`}
+    >
       <body className="flex min-h-dvh flex-col pb-[4.75rem] md:pb-0">
         <a
           href="#main"

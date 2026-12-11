@@ -187,7 +187,7 @@ export function Header({
                     className="flex items-center justify-between gap-4 py-4"
                   >
                     <span
-                      className={`font-display text-[1.75rem] font-bold tracking-[-0.03em] ${
+                      className={`font-display text-[1.75rem] font-semibold tracking-[-0.015em] ${
                         active ? "text-brand" : "text-ink"
                       }`}
                     >

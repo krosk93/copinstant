@@ -205,7 +205,7 @@ export default async function HomePage({
                 </div>
 
                 <div className="animate-float absolute -left-3 top-7 rotate-[-6deg] rounded-2xl border border-line bg-white/95 px-4 py-3 text-ink shadow-xl sm:-left-8">
-                  <p className="font-display text-2xl font-extrabold leading-none text-brand">
+                  <p className="font-display text-2xl font-semibold leading-none text-brand">
                     {t.hero.imageBadge.value}
                   </p>
                   <p className="mt-1 text-[0.65rem] font-semibold uppercase tracking-[0.08em] text-muted">
@@ -223,7 +223,7 @@ export default async function HomePage({
           <dl className="grid grid-cols-3 divide-x divide-line border-t border-line py-7 sm:py-8">
             {t.hero.stats.map((stat) => (
               <div key={stat.label} className="px-4 first:pl-0 last:pr-0">
-                <dt className="font-display text-2xl font-extrabold tracking-[-0.03em] text-ink sm:text-3xl">
+                <dt className="font-display text-2xl font-semibold tracking-[-0.015em] text-ink sm:text-3xl">
                   {stat.value}
                 </dt>
                 <dd className="mt-1 text-xs leading-snug text-muted sm:text-sm">
@@ -244,7 +244,7 @@ export default async function HomePage({
               </span>
               <div>
                 <p className="eyebrow">{dict.family.eyebrow}</p>
-                <h2 className="mt-3 font-display text-2xl font-bold tracking-[-0.03em] sm:text-3xl">
+                <h2 className="mt-3 font-display text-2xl font-semibold tracking-[-0.015em] sm:text-3xl">
                   {dict.family.title}
                 </h2>
                 <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
@@ -285,11 +285,11 @@ export default async function HomePage({
                     <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-soft text-brand transition-colors group-hover:bg-brand group-hover:text-white">
                       <Icon name={serviceIcons[item.key]} size={24} />
                     </span>
-                    <span className="font-display text-sm font-bold tracking-[0.08em] text-muted/50">
+                    <span className="font-display text-sm font-semibold tracking-[0.08em] text-muted/50">
                       {item.number}
                     </span>
                   </div>
-                  <h3 className="mt-6 font-display text-2xl font-bold tracking-[-0.03em]">
+                  <h3 className="mt-6 font-display text-2xl font-semibold tracking-[-0.015em]">
                     {item.title}
                   </h3>
                   <p className="mt-2 max-w-md text-sm leading-relaxed text-muted">
@@ -361,10 +361,10 @@ export default async function HomePage({
             {t.steps.items.map((item, index) => (
               <Reveal key={item.step} delay={index * 80}>
                 <div className="border-t border-ink/20 pt-5">
-                  <p className="font-display text-sm font-bold tracking-[0.1em] text-brand">
+                  <p className="font-display text-sm font-semibold tracking-[0.1em] text-brand">
                     {item.step}
                   </p>
-                  <h3 className="mt-3 font-display text-xl font-bold sm:text-2xl">
+                  <h3 className="mt-3 font-display text-xl font-semibold sm:text-2xl">
                     {item.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">
@@ -413,7 +413,7 @@ export default async function HomePage({
                     />
                   ) : null}
                   <div className="relative flex items-center justify-between gap-4">
-                    <h3 className="font-display text-xl font-bold">{card.title}</h3>
+                    <h3 className="font-display text-xl font-semibold">{card.title}</h3>
                     <span
                       className={`rounded-full px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.1em] ${
                         card.featured
@@ -424,7 +424,7 @@ export default async function HomePage({
                       {dict.common.webPrice}
                     </span>
                   </div>
-                  <p className="relative mt-6 font-display text-5xl font-extrabold tracking-[-0.05em] sm:text-6xl">
+                  <p className="relative mt-6 font-display text-5xl font-semibold tracking-[-0.01em] sm:text-6xl">
                     {card.price}
                   </p>
                   <p
@@ -580,7 +580,7 @@ export default async function HomePage({
                 className="group rounded-2xl border border-ink bg-ink p-5 text-paper transition-transform hover:-translate-y-0.5"
               >
                 <Icon name="upload" size={20} className="text-brand" />
-                <p className="mt-3 font-display text-lg font-bold">
+                <p className="mt-3 font-display text-lg font-semibold">
                   {t.location.orderTitle}
                 </p>
                 <p className="mt-1 text-xs leading-relaxed text-paper/60">
@@ -592,7 +592,7 @@ export default async function HomePage({
                 className="group rounded-2xl border border-line bg-[#fffdf9] p-5 transition-transform hover:-translate-y-0.5"
               >
                 <Icon name="phone" size={20} className="text-brand" />
-                <p className="mt-3 font-display text-lg font-bold">
+                <p className="mt-3 font-display text-lg font-semibold">
                   {t.location.phoneTitle}
                 </p>
                 <p className="mt-1 text-xs leading-relaxed text-muted">
@@ -603,7 +603,7 @@ export default async function HomePage({
 
             <div className="mt-3 rounded-2xl border border-line bg-[#fffdf9] p-5">
               <div className="flex items-center justify-between gap-4">
-                <h3 className="font-display text-lg font-bold">
+                <h3 className="font-display text-lg font-semibold">
                   {t.location.hoursTitle}
                 </h3>
                 <Icon name="clock" size={18} className="text-brand" />

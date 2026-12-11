@@ -44,7 +44,7 @@ export function Footer({
 
           <div className="grid gap-8 sm:grid-cols-3">
             <div>
-              <h3 className="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-paper/55">
+              <h3 className="font-sans text-[0.7rem] font-bold uppercase tracking-[0.14em] text-paper/55">
                 {footer.servicesTitle}
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm">
@@ -70,7 +70,7 @@ export function Footer({
             </div>
 
             <div>
-              <h3 className="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-paper/55">
+              <h3 className="font-sans text-[0.7rem] font-bold uppercase tracking-[0.14em] text-paper/55">
                 {footer.contactTitle}
               </h3>
               <ul className="mt-4 space-y-3 text-sm">
@@ -111,7 +111,7 @@ export function Footer({
             </div>
 
             <div>
-              <h3 className="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-paper/55">
+              <h3 className="font-sans text-[0.7rem] font-bold uppercase tracking-[0.14em] text-paper/55">
                 {footer.hoursTitle}
               </h3>
               <dl className="mt-4 space-y-3 text-sm text-paper/75">
@@ -163,7 +163,7 @@ export function Footer({
 
       <p
         aria-hidden="true"
-        className="pointer-events-none select-none whitespace-nowrap pb-2 text-center font-display text-[clamp(4.5rem,15vw,13rem)] font-extrabold leading-none tracking-[-0.07em] text-paper/[0.045]"
+        className="pointer-events-none select-none whitespace-nowrap pb-2 text-center font-display text-[clamp(4.5rem,15vw,13rem)] font-semibold leading-none tracking-[-0.015em] text-paper/[0.045]"
       >
         copinstant
       </p>

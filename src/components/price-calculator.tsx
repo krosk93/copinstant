@@ -151,7 +151,7 @@ export function PriceCalculator({
                 onChange={(event) =>
                   setQuantity(clamp(Number(event.target.value)))
                 }
-                className="h-11 w-full rounded-full border border-line bg-white px-4 text-center font-display text-lg font-bold tabular-nums text-ink focus:border-brand focus:outline-none"
+                className="h-11 w-full rounded-full border border-line bg-white px-4 text-center font-display text-lg font-semibold tabular-nums text-ink focus:border-brand focus:outline-none"
               />
               <button
                 type="button"
@@ -193,7 +193,7 @@ export function PriceCalculator({
           <p className="text-[0.68rem] font-bold uppercase tracking-[0.14em] text-paper/50">
             {labels.total}
           </p>
-          <p className="mt-2 font-display text-[2.6rem] font-bold leading-none tracking-[-0.04em] tabular-nums sm:text-5xl">
+          <p className="mt-2 font-display text-[2.6rem] font-semibold leading-none tracking-[-0.01em] tabular-nums sm:text-5xl">
             {formatPrice(total, lang)}
           </p>
           <p className="mt-2 text-sm text-paper/60">

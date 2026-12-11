@@ -75,10 +75,10 @@ export default async function ContactPage({
                   <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-soft text-brand">
                     <Icon name={card.icon} size={19} />
                   </span>
-                  <h2 className="mt-4 text-[0.68rem] font-bold uppercase tracking-[0.12em] text-muted">
+                  <h2 className="mt-4 font-sans text-[0.68rem] font-bold uppercase tracking-[0.12em] text-muted">
                     {card.title}
                   </h2>
-                  <p className="mt-2 break-words font-display text-base font-bold leading-snug tracking-[-0.01em]">
+                  <p className="mt-2 break-words font-display text-base font-semibold leading-snug tracking-[-0.01em]">
                     {card.value}
                   </p>
                   <p className="mt-2 text-xs leading-relaxed text-muted">
@@ -148,7 +148,7 @@ export default async function ContactPage({
                   <p className="relative text-[0.68rem] font-bold uppercase tracking-[0.14em] text-brand">
                     {t.order.eyebrow}
                   </p>
-                  <h2 className="relative mt-3 font-display text-2xl font-bold tracking-[-0.03em]">
+                  <h2 className="relative mt-3 font-display text-2xl font-semibold tracking-[-0.015em]">
                     {t.order.title}
                   </h2>
                   <p className="relative mt-2 text-sm leading-relaxed text-paper/60">
@@ -181,7 +181,7 @@ export default async function ContactPage({
                       <Icon name="sparkle" size={19} />
                     </span>
                     <div>
-                      <h2 className="font-display text-lg font-bold">
+                      <h2 className="font-display text-lg font-semibold">
                         {t.special.title}
                       </h2>
                       <p className="mt-2 text-sm leading-relaxed text-muted">

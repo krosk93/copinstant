@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Inter } from "next/font/google";
+import { Coming_Soon, Fredoka, Inter } from "next/font/google";
 import Link from "next/link";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
@@ -14,8 +14,15 @@ const inter = Inter({
   display: "swap",
 });
 
-const bricolage = Bricolage_Grotesque({
-  variable: "--font-bricolage",
+const fredoka = Fredoka({
+  variable: "--font-fredoka",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const comingSoon = Coming_Soon({
+  variable: "--font-coming-soon",
+  weight: "400",
   subsets: ["latin"],
   display: "swap",
 });
@@ -28,7 +35,10 @@ export const metadata: Metadata = {
 
 export default function GlobalNotFound() {
   return (
-    <html lang="es" className={`${inter.variable} ${bricolage.variable}`}>
+    <html
+      lang="es"
+      className={`${inter.variable} ${fredoka.variable} ${comingSoon.variable}`}
+    >
       <body className="flex min-h-dvh flex-col pb-[4.75rem] md:pb-0">
         <Header lang="es" nav={es.nav} />
         <main id="main" className="flex-1">

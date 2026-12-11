@@ -62,7 +62,7 @@ export default async function PrintPage({
                 <Icon name="store" size={23} />
               </span>
               <div>
-                <h2 className="font-display text-2xl font-bold tracking-[-0.03em]">
+                <h2 className="font-display text-2xl font-semibold tracking-[-0.015em]">
                   {dict.family.bannerTitle}
                 </h2>
                 <p className="mt-1 max-w-xl text-sm leading-relaxed text-muted">
@@ -118,7 +118,7 @@ export default async function PrintPage({
                   <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-soft text-brand">
                     <Icon name={group.icon} size={21} />
                   </span>
-                  <h3 className="mt-5 font-display text-xl font-bold">
+                  <h3 className="mt-5 font-display text-xl font-semibold">
                     {group.title}
                   </h3>
                   <dl className="mt-4 space-y-2">
@@ -154,11 +154,11 @@ export default async function PrintPage({
             {t.formats.items.map((item, index) => (
               <Reveal key={item.title} delay={index * 60} className="h-full">
                 <div className="card card-hover flex h-full gap-4 p-6">
-                  <span className="mt-1 font-display text-sm font-bold text-brand">
+                  <span className="mt-1 font-display text-sm font-semibold text-brand">
                     0{index + 1}
                   </span>
                   <div>
-                    <h3 className="font-display text-xl font-bold">
+                    <h3 className="font-display text-xl font-semibold">
                       {item.title}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-muted">

@@ -44,10 +44,10 @@ export default async function ThesisPage({
             {t.formats.cards.map((card, index) => (
               <Reveal key={card.title} delay={index * 70} className="h-full">
                 <div className="card h-full p-6">
-                  <p className="font-display text-sm font-bold tracking-[0.08em] text-brand">
+                  <p className="font-display text-sm font-semibold tracking-[0.08em] text-brand">
                     0{index + 1}
                   </p>
-                  <h3 className="mt-3 font-display text-xl font-bold">
+                  <h3 className="mt-3 font-display text-xl font-semibold">
                     {card.title}
                   </h3>
                   <ul className="mt-4 space-y-2">
@@ -122,10 +122,10 @@ export default async function ThesisPage({
             {t.process.steps.map((step, index) => (
               <Reveal key={step.step} delay={index * 70}>
                 <div className="border-t border-ink/20 pt-5">
-                  <p className="font-display text-sm font-bold tracking-[0.1em] text-brand">
+                  <p className="font-display text-sm font-semibold tracking-[0.1em] text-brand">
                     {step.step}
                   </p>
-                  <h3 className="mt-3 font-display text-xl font-bold sm:text-2xl">
+                  <h3 className="mt-3 font-display text-xl font-semibold sm:text-2xl">
                     {step.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">

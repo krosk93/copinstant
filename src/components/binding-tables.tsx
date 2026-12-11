@@ -14,7 +14,7 @@ export function BindingTables({
       <div className="grid gap-6 lg:grid-cols-2">
         <div className="overflow-hidden rounded-2xl border border-line bg-[#fffdf9]">
           <div className="border-b border-line bg-paper-2/50 px-5 py-4">
-            <h3 className="font-display text-lg font-bold tracking-[-0.02em] sm:text-xl">
+            <h3 className="font-display text-lg font-semibold tracking-[-0.01em] sm:text-xl">
               {labels.spiralTitle}
             </h3>
           </div>
@@ -48,7 +48,7 @@ export function BindingTables({
 
         <div className="overflow-hidden rounded-2xl border border-line bg-[#fffdf9]">
           <div className="border-b border-line bg-paper-2/50 px-5 py-4">
-            <h3 className="font-display text-lg font-bold tracking-[-0.02em] sm:text-xl">
+            <h3 className="font-display text-lg font-semibold tracking-[-0.01em] sm:text-xl">
               {labels.thermalTitle}
             </h3>
           </div>
