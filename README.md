@@ -14,7 +14,7 @@ npm run start    # servidor de producción
 npm run lint
 ```
 
-La raíz `/` redirige a `/es` o `/en` según el `Accept-Language` del navegador (proxy).
+La raíz `/` redirige a `/es` en el servidor. En el export estático de GitHub Pages, la portada generada elige `/es/` o `/en/` según el idioma del navegador.
 
 ## Rutas
 
@@ -42,7 +42,9 @@ src/
     i18n.ts              Utilidades de idioma, rutas y formato de precios
     prices.ts            Tarifas de impresión, encuadernación y extras
     site.ts              Datos de contacto, horario y enlaces
-  proxy.ts               Redirección inicial por idioma
+    assets.ts            Prefijo de assets para el basePath de GitHub Pages
+  app/global-not-found.tsx  404 global de marca
+scripts/pages-postbuild.mjs Portada e idioma para GitHub Pages
 ```
 
 ## Datos y contenido
